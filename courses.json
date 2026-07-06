@@ -1,0 +1,32 @@
+[
+  {
+    "course": "Python Basics",
+    "skills": ["python", "programming"],
+    "prerequisites": []
+  },
+  {
+    "course": "Data Structures",
+    "skills": ["python", "data structures"],
+    "prerequisites": ["Python Basics"]
+  },
+  {
+    "course": "Statistics for Data Science",
+    "skills": ["statistics", "math"],
+    "prerequisites": []
+  },
+  {
+    "course": "SQL for Analytics",
+    "skills": ["sql", "data analysis"],
+    "prerequisites": []
+  },
+  {
+    "course": "Machine Learning",
+    "skills": ["python", "statistics", "machine learning"],
+    "prerequisites": ["Data Structures", "Statistics for Data Science"]
+  },
+  {
+    "course": "Deep Learning",
+    "skills": ["python", "machine learning", "deep learning"],
+    "prerequisites": ["Machine Learning"]
+  }
+]

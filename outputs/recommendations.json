@@ -1,0 +1,88 @@
+{
+  "students": [
+    {
+      "student": "Alice",
+      "learning_path": [
+        {
+          "course": "Python Basics",
+          "reason": "Builds on your existing skill in python."
+        },
+        {
+          "course": "Data Structures",
+          "reason": "Builds on your existing skill in python."
+        },
+        {
+          "course": "Statistics for Data Science",
+          "reason": "Supports your goal of working toward ML Engineer."
+        },
+        {
+          "course": "Machine Learning",
+          "reason": "Builds on your existing skill in python."
+        }
+      ]
+    },
+    {
+      "student": "Bob",
+      "learning_path": [
+        {
+          "course": "Statistics for Data Science",
+          "reason": "Supports your goal of working toward Data Analyst."
+        },
+        {
+          "course": "SQL for Analytics",
+          "reason": "Supports your goal of working toward Data Analyst."
+        },
+        {
+          "course": "Python Basics",
+          "reason": "Supports your goal of working toward Data Analyst."
+        },
+        {
+          "course": "Data Structures",
+          "reason": "Supports your goal of working toward Data Analyst."
+        }
+      ]
+    },
+    {
+      "student": "Charlie",
+      "learning_path": [
+        {
+          "course": "Statistics for Data Science",
+          "reason": "Supports your goal of working toward AI."
+        },
+        {
+          "course": "SQL for Analytics",
+          "reason": "Supports your goal of working toward AI."
+        },
+        {
+          "course": "Python Basics",
+          "reason": "Supports your goal of working toward AI."
+        },
+        {
+          "course": "Data Structures",
+          "reason": "Supports your goal of working toward AI."
+        }
+      ]
+    },
+    {
+      "student": "Dana",
+      "learning_path": [
+        {
+          "course": "Statistics for Data Science",
+          "reason": "Supports your goal of working toward Data Science."
+        },
+        {
+          "course": "SQL for Analytics",
+          "reason": "Supports your goal of working toward Data Science."
+        },
+        {
+          "course": "Python Basics",
+          "reason": "Supports your goal of working toward Data Science."
+        },
+        {
+          "course": "Data Structures",
+          "reason": "Supports your goal of working toward Data Science."
+        }
+      ]
+    }
+  ]
+}

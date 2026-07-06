@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Alice",
+    "background": "BSc Computer Science",
+    "skills": ["python"],
+    "goal": "Become ML Engineer"
+  },
+  {
+    "name": "Bob",
+    "background": "Mechanical Engineer",
+    "skills": [],
+    "goal": "Become Data Analyst"
+  },
+  {
+    "name": "Charlie",
+    "background": "Commerce",
+    "skills": ["excel"],
+    "goal": "Learn AI"
+  },
+  {
+    "name": "Dana",
+    "background": "Marketing Specialist",
+    "skills": ["communication"],
+    "goal": "Work in Data Science"
+  }
+]
